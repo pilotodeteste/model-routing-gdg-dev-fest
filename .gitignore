@@ -1,0 +1,11 @@
+# segredos
+.env
+
+# ambiente local
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# versão antiga do lab, substituída pelos três notebooks
+lab_model_routing.ipynb
