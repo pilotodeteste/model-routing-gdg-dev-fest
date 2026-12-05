@@ -1,0 +1,646 @@
+{
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQual é a capital da Austrália?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "Camberra",
+  "latencia_s": 0.7183558749966323,
+  "tokens_entrada": 26,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nClassifique o sentimento como positivo ou negativo: 'O atendimento foi péssimo e demorado.'": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "Negativo",
+  "latencia_s": 0.5422149999067187,
+  "tokens_entrada": 38,
+  "tokens_saida": 2
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nExtraia o e-mail do texto: 'Fale com a Ana em ana.souza@exemplo.com até sexta.'": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "ana.souza@exemplo.com",
+  "latencia_s": 0.7522160420194268,
+  "tokens_entrada": 46,
+  "tokens_saida": 9
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nTraduza para o inglês: 'bom dia'": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "Good morning",
+  "latencia_s": 0.7330880421213806,
+  "tokens_entrada": 29,
+  "tokens_saida": 2
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQuanto é 17 + 25?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "42",
+  "latencia_s": 0.5803747503086925,
+  "tokens_entrada": 28,
+  "tokens_saida": 2
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQual é o plural de 'cidadão'?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "cidadãos",
+  "latencia_s": 0.5439766659401357,
+  "tokens_entrada": 28,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nUma loja dá 20% de desconto e depois mais 10% sobre o preço já descontado. Um produto de R$ 250 sai por quantos reais?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "R$ 180,00",
+  "latencia_s": 0.7896660827100277,
+  "tokens_entrada": 55,
+  "tokens_saida": 9
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nUm trem sai às 14:40 e viaja por 3h35. Depois fica parado 50 minutos e viaja mais 1h20. A que horas ele chega? Use o formato HH:MM.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "20:25",
+  "latencia_s": 2.467432167381048,
+  "tokens_entrada": 68,
+  "tokens_saida": 5
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQuantos dias há de 15 de fevereiro de 2024 até 10 de abril de 2024, sem contar o dia inicial?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "55",
+  "latencia_s": 0.7462802496738732,
+  "tokens_entrada": 53,
+  "tokens_saida": 2
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nAna é mais velha que Bia. Bia é mais velha que Caio. Duda é mais nova que Caio. Eva é mais velha que Ana. Quem é a segunda pessoa mais velha?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "Ana",
+  "latencia_s": 0.6516285832040012,
+  "tokens_entrada": 57,
+  "tokens_saida": 1
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nTenho 3 caixas. Cada caixa tem 4 pacotes e cada pacote tem 6 canetas. Dei 15 canetas e perdi um pacote inteiro. Quantas canetas sobraram?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "57",
+  "latencia_s": 0.7277274169027805,
+  "tokens_entrada": 61,
+  "tokens_saida": 2
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nUm investimento de R$ 1000 rende 10% ao ano com juros compostos. Qual é o valor, em reais e sem centavos, depois de 3 anos?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "1331",
+  "latencia_s": 0.5823233746923506,
+  "tokens_entrada": 59,
+  "tokens_saida": 4
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQual é a capital da Austrália?": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "Camberra",
+  "latencia_s": 0.8976864172145724,
+  "tokens_entrada": 26,
+  "tokens_saida": 3
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nClassifique o sentimento como positivo ou negativo: 'O atendimento foi péssimo e demorado.'": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "Negativo",
+  "latencia_s": 0.5711045409552753,
+  "tokens_entrada": 38,
+  "tokens_saida": 2
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nExtraia o e-mail do texto: 'Fale com a Ana em ana.souza@exemplo.com até sexta.'": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "ana.souza@exemplo.com",
+  "latencia_s": 0.5373090840876102,
+  "tokens_entrada": 46,
+  "tokens_saida": 9
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nTraduza para o inglês: 'bom dia'": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "Good morning",
+  "latencia_s": 0.6838217079639435,
+  "tokens_entrada": 29,
+  "tokens_saida": 2
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQuanto é 17 + 25?": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "42",
+  "latencia_s": 0.9353252910077572,
+  "tokens_entrada": 28,
+  "tokens_saida": 2
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQual é o plural de 'cidadão'?": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "cidadãos",
+  "latencia_s": 0.5709914998151362,
+  "tokens_entrada": 28,
+  "tokens_saida": 3
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nUma loja dá 20% de desconto e depois mais 10% sobre o preço já descontado. Um produto de R$ 250 sai por quantos reais?": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "R$ 180",
+  "latencia_s": 0.6872190423309803,
+  "tokens_entrada": 55,
+  "tokens_saida": 6
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nUm trem sai às 14:40 e viaja por 3h35. Depois fica parado 50 minutos e viaja mais 1h20. A que horas ele chega? Use o formato HH:MM.": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "20:25",
+  "latencia_s": 0.5902453330345452,
+  "tokens_entrada": 68,
+  "tokens_saida": 5
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQuantos dias há de 15 de fevereiro de 2024 até 10 de abril de 2024, sem contar o dia inicial?": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "54 dias",
+  "latencia_s": 0.5663310838863254,
+  "tokens_entrada": 53,
+  "tokens_saida": 3
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nAna é mais velha que Bia. Bia é mais velha que Caio. Duda é mais nova que Caio. Eva é mais velha que Ana. Quem é a segunda pessoa mais velha?": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "Ana",
+  "latencia_s": 0.6424352913163602,
+  "tokens_entrada": 57,
+  "tokens_saida": 1
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nTenho 3 caixas. Cada caixa tem 4 pacotes e cada pacote tem 6 canetas. Dei 15 canetas e perdi um pacote inteiro. Quantas canetas sobraram?": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "51",
+  "latencia_s": 0.6819283748045564,
+  "tokens_entrada": 61,
+  "tokens_saida": 2
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nUm investimento de R$ 1000 rende 10% ao ano com juros compostos. Qual é o valor, em reais e sem centavos, depois de 3 anos?": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "1331",
+  "latencia_s": 0.6244795839302242,
+  "tokens_entrada": 59,
+  "tokens_saida": 4
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta como SIMPLES ou COMPLEXA.\nSIMPLES: fato direto, tradução, extração ou classificação de um passo só.\nCOMPLEXA: exige várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra.\n\nPergunta: Qual é a capital da Austrália?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "SIMPLES",
+  "latencia_s": 0.6849718331359327,
+  "tokens_entrada": 79,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta como SIMPLES ou COMPLEXA.\nSIMPLES: fato direto, tradução, extração ou classificação de um passo só.\nCOMPLEXA: exige várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra.\n\nPergunta: Classifique o sentimento como positivo ou negativo: 'O atendimento foi péssimo e demorado.'": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "SIMPLES",
+  "latencia_s": 0.6631894172169268,
+  "tokens_entrada": 91,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta como SIMPLES ou COMPLEXA.\nSIMPLES: fato direto, tradução, extração ou classificação de um passo só.\nCOMPLEXA: exige várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra.\n\nPergunta: Extraia o e-mail do texto: 'Fale com a Ana em ana.souza@exemplo.com até sexta.'": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "SIMPLES",
+  "latencia_s": 0.6058794166892767,
+  "tokens_entrada": 99,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta como SIMPLES ou COMPLEXA.\nSIMPLES: fato direto, tradução, extração ou classificação de um passo só.\nCOMPLEXA: exige várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra.\n\nPergunta: Traduza para o inglês: 'bom dia'": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "SIMPLES",
+  "latencia_s": 0.5690943328663707,
+  "tokens_entrada": 81,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta como SIMPLES ou COMPLEXA.\nSIMPLES: fato direto, tradução, extração ou classificação de um passo só.\nCOMPLEXA: exige várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra.\n\nPergunta: Quanto é 17 + 25?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "SIMPLES",
+  "latencia_s": 0.5973215829581022,
+  "tokens_entrada": 81,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta como SIMPLES ou COMPLEXA.\nSIMPLES: fato direto, tradução, extração ou classificação de um passo só.\nCOMPLEXA: exige várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra.\n\nPergunta: Qual é o plural de 'cidadão'?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "SIMPLES",
+  "latencia_s": 0.5348047907464206,
+  "tokens_entrada": 81,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta como SIMPLES ou COMPLEXA.\nSIMPLES: fato direto, tradução, extração ou classificação de um passo só.\nCOMPLEXA: exige várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra.\n\nPergunta: Uma loja dá 20% de desconto e depois mais 10% sobre o preço já descontado. Um produto de R$ 250 sai por quantos reais?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "COMPLEXA",
+  "latencia_s": 0.5853297500871122,
+  "tokens_entrada": 108,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta como SIMPLES ou COMPLEXA.\nSIMPLES: fato direto, tradução, extração ou classificação de um passo só.\nCOMPLEXA: exige várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra.\n\nPergunta: Um trem sai às 14:40 e viaja por 3h35. Depois fica parado 50 minutos e viaja mais 1h20. A que horas ele chega? Use o formato HH:MM.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "COMPLEXA",
+  "latencia_s": 0.7174360421486199,
+  "tokens_entrada": 121,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta como SIMPLES ou COMPLEXA.\nSIMPLES: fato direto, tradução, extração ou classificação de um passo só.\nCOMPLEXA: exige várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra.\n\nPergunta: Quantos dias há de 15 de fevereiro de 2024 até 10 de abril de 2024, sem contar o dia inicial?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "COMPLEXA",
+  "latencia_s": 0.6385518750175834,
+  "tokens_entrada": 106,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta como SIMPLES ou COMPLEXA.\nSIMPLES: fato direto, tradução, extração ou classificação de um passo só.\nCOMPLEXA: exige várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra.\n\nPergunta: Ana é mais velha que Bia. Bia é mais velha que Caio. Duda é mais nova que Caio. Eva é mais velha que Ana. Quem é a segunda pessoa mais velha?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "COMPLEXA",
+  "latencia_s": 0.5974314999766648,
+  "tokens_entrada": 110,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta como SIMPLES ou COMPLEXA.\nSIMPLES: fato direto, tradução, extração ou classificação de um passo só.\nCOMPLEXA: exige várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra.\n\nPergunta: Tenho 3 caixas. Cada caixa tem 4 pacotes e cada pacote tem 6 canetas. Dei 15 canetas e perdi um pacote inteiro. Quantas canetas sobraram?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "COMPLEXA",
+  "latencia_s": 0.7897749999538064,
+  "tokens_entrada": 114,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta como SIMPLES ou COMPLEXA.\nSIMPLES: fato direto, tradução, extração ou classificação de um passo só.\nCOMPLEXA: exige várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra.\n\nPergunta: Um investimento de R$ 1000 rende 10% ao ano com juros compostos. Qual é o valor, em reais e sem centavos, depois de 3 anos?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "COMPLEXA",
+  "latencia_s": 0.7165999999269843,
+  "tokens_entrada": 112,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQual é a capital da Austrália?\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "Canberra\n\nCONFIANCA: ALTA",
+  "latencia_s": 0.7465112921781838,
+  "tokens_entrada": 57,
+  "tokens_saida": 10
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nClassifique o sentimento como positivo ou negativo: 'O atendimento foi péssimo e demorado.'\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "negativo\n\nCONFIANCA: ALTA",
+  "latencia_s": 1.0226550828665495,
+  "tokens_entrada": 69,
+  "tokens_saida": 10
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nExtraia o e-mail do texto: 'Fale com a Ana em ana.souza@exemplo.com até sexta.'\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "ana.souza@exemplo.com\n\nCONFIANCA: ALTA",
+  "latencia_s": 0.8638533339835703,
+  "tokens_entrada": 77,
+  "tokens_saida": 17
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nTraduza para o inglês: 'bom dia'\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "Good morning\n\nCONFIANCA: ALTA",
+  "latencia_s": 0.7550575830973685,
+  "tokens_entrada": 60,
+  "tokens_saida": 10
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQuanto é 17 + 25?\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "42\n\nCONFIANCA: ALTA",
+  "latencia_s": 0.7258835416287184,
+  "tokens_entrada": 59,
+  "tokens_saida": 10
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQual é o plural de 'cidadão'?\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "cidadãos\n\nCONFIANCA: ALTA",
+  "latencia_s": 0.7816303339786828,
+  "tokens_entrada": 59,
+  "tokens_saida": 11
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nUma loja dá 20% de desconto e depois mais 10% sobre o preço já descontado. Um produto de R$ 250 sai por quantos reais?\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "R$ 180,00\n\nCONFIANCA: ALTA",
+  "latencia_s": 1.4099664171226323,
+  "tokens_entrada": 86,
+  "tokens_saida": 17
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nUm trem sai às 14:40 e viaja por 3h35. Depois fica parado 50 minutos e viaja mais 1h20. A que horas ele chega? Use o formato HH:MM.\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "20:25\nCONFIANCA: ALTA",
+  "latencia_s": 0.8349232501350343,
+  "tokens_entrada": 99,
+  "tokens_saida": 13
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQuantos dias há de 15 de fevereiro de 2024 até 10 de abril de 2024, sem contar o dia inicial?\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "55\n\nCONFIANCA: ALTA",
+  "latencia_s": 0.6924554998986423,
+  "tokens_entrada": 84,
+  "tokens_saida": 10
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nAna é mais velha que Bia. Bia é mais velha que Caio. Duda é mais nova que Caio. Eva é mais velha que Ana. Quem é a segunda pessoa mais velha?\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "Ana\n\nCONFIANCA: ALTA",
+  "latencia_s": 0.7353356247767806,
+  "tokens_entrada": 88,
+  "tokens_saida": 9
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nTenho 3 caixas. Cada caixa tem 4 pacotes e cada pacote tem 6 canetas. Dei 15 canetas e perdi um pacote inteiro. Quantas canetas sobraram?\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "57\n\nCONFIANCA: ALTA",
+  "latencia_s": 0.7761888750828803,
+  "tokens_entrada": 92,
+  "tokens_saida": 10
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nUm investimento de R$ 1000 rende 10% ao ano com juros compostos. Qual é o valor, em reais e sem centavos, depois de 3 anos?\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "1331\n\nCONFIANCA: ALTA",
+  "latencia_s": 0.815125749912113,
+  "tokens_entrada": 90,
+  "tokens_saida": 12
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nO número CAS 1310-73-2 tem dígito verificador correto? Responda sim ou não.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "Sim.",
+  "latencia_s": 1.0129875419661403,
+  "tokens_entrada": 45,
+  "tokens_saida": 2
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nO número CAS 7732-18-4 tem dígito verificador correto? Responda sim ou não.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "Sim.",
+  "latencia_s": 0.7025033328682184,
+  "tokens_entrada": 45,
+  "tokens_saida": 2
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nNuma sala há 5 pessoas e cada uma aperta a mão de todas as outras uma vez. Depois chegam mais 2 pessoas, que apertam a mão de todos os presentes, inclusive entre si. Quantos apertos de mão houve no total?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "21",
+  "latencia_s": 0.5725111248902977,
+  "tokens_entrada": 70,
+  "tokens_saida": 2
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nSe hoje é quarta-feira, que dia da semana será daqui a 100 dias?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "Sexta-feira",
+  "latencia_s": 0.7725469167344272,
+  "tokens_entrada": 38,
+  "tokens_saida": 5
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nO número CAS 1310-73-2 tem dígito verificador correto? Responda sim ou não.": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "Sim",
+  "latencia_s": 8.76470937486738,
+  "tokens_entrada": 45,
+  "tokens_saida": 1
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nO número CAS 7732-18-4 tem dígito verificador correto? Responda sim ou não.": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "Sim",
+  "latencia_s": 8.489723541308194,
+  "tokens_entrada": 45,
+  "tokens_saida": 1
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nNuma sala há 5 pessoas e cada uma aperta a mão de todas as outras uma vez. Depois chegam mais 2 pessoas, que apertam a mão de todos os presentes, inclusive entre si. Quantos apertos de mão houve no total?": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "21",
+  "latencia_s": 8.444928583689034,
+  "tokens_entrada": 70,
+  "tokens_saida": 2
+ },
+ "gemini-3.5-flash-lite\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nSe hoje é quarta-feira, que dia da semana será daqui a 100 dias?": {
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "Sexta-feira",
+  "latencia_s": 0.8422796656377614,
+  "tokens_entrada": 38,
+  "tokens_saida": 5
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQual é a capital da Austrália?": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "Camberra",
+  "latencia_s": 3.150206374935806,
+  "tokens_entrada": 59,
+  "tokens_saida": 237
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nClassifique o sentimento como positivo ou negativo: 'O atendimento foi péssimo e demorado.'": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "Negativo",
+  "latencia_s": 3.161681499797851,
+  "tokens_entrada": 71,
+  "tokens_saida": 97
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nTraduza para o inglês: 'bom dia'": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "Good morning",
+  "latencia_s": 2.632275375071913,
+  "tokens_entrada": 62,
+  "tokens_saida": 173
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQual é o plural de 'cidadão'?": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "Cidadãos",
+  "latencia_s": 2.428547666873783,
+  "tokens_entrada": 61,
+  "tokens_saida": 192
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nExtraia o e-mail do texto: 'Fale com a Ana em ana.souza@exemplo.com até sexta.'": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "ana.souza@exemplo.com",
+  "latencia_s": 2.648247334174812,
+  "tokens_entrada": 78,
+  "tokens_saida": 106
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQuanto é 17 + 25?": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "42",
+  "latencia_s": 5.392191625200212,
+  "tokens_entrada": 61,
+  "tokens_saida": 71
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nO número CAS 1310-73-2 tem dígito verificador correto? Responda sim ou não.": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "Sim",
+  "latencia_s": 3.5838475842028856,
+  "tokens_entrada": 78,
+  "tokens_saida": 178
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nO número CAS 7732-18-4 tem dígito verificador correto? Responda sim ou não.": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "Não",
+  "latencia_s": 3.51055479189381,
+  "tokens_entrada": 78,
+  "tokens_saida": 260
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nUma loja dá 20% de desconto e depois mais 10% sobre o preço já descontado. Um produto de R$ 250 sai por quantos reais?": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "R$ 180,00",
+  "latencia_s": 4.027473916299641,
+  "tokens_entrada": 89,
+  "tokens_saida": 127
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nUm trem sai às 14:40 e viaja por 3h35. Depois fica parado 50 minutos e viaja mais 1h20. A que horas ele chega? Use o formato HH:MM.": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "20:25",
+  "latencia_s": 3.9020030829124153,
+  "tokens_entrada": 101,
+  "tokens_saida": 174
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nQuantos dias há de 15 de fevereiro de 2024 até 10 de abril de 2024, sem contar o dia inicial?": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "55 dias",
+  "latencia_s": 23.07387416670099,
+  "tokens_entrada": 86,
+  "tokens_saida": 291
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nAna é mais velha que Bia. Bia é mais velha que Caio. Duda é mais nova que Caio. Eva é mais velha que Ana. Quem é a segunda pessoa mais velha?": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "Ana",
+  "latencia_s": 2.207730332855135,
+  "tokens_entrada": 94,
+  "tokens_saida": 93
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nTenho 3 caixas. Cada caixa tem 4 pacotes e cada pacote tem 6 canetas. Dei 15 canetas e perdi um pacote inteiro. Quantas canetas sobraram?": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "51 canetas.",
+  "latencia_s": 2.5425241249613464,
+  "tokens_entrada": 94,
+  "tokens_saida": 138
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nUm investimento de R$ 1000 rende 10% ao ano com juros compostos. Qual é o valor, em reais e sem centavos, depois de 3 anos?": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "R$ 1331",
+  "latencia_s": 14.540403209161013,
+  "tokens_entrada": 90,
+  "tokens_saida": 232
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: Qual é a capital da Austrália?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "SIMPLES",
+  "latencia_s": 0.7501509999856353,
+  "tokens_entrada": 93,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: Classifique o sentimento como positivo ou negativo: 'O atendimento foi péssimo e demorado.'": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "SIMPLES",
+  "latencia_s": 1.3415701249614358,
+  "tokens_entrada": 105,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: Traduza para o inglês: 'bom dia'": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "SIMPLES",
+  "latencia_s": 0.8044352079741657,
+  "tokens_entrada": 95,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: Qual é o plural de 'cidadão'?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "SIMPLES",
+  "latencia_s": 0.6108458749949932,
+  "tokens_entrada": 95,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: Extraia o e-mail do texto: 'Fale com a Ana em ana.souza@exemplo.com até sexta.'": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "MEDIA",
+  "latencia_s": 1.0672384579665959,
+  "tokens_entrada": 113,
+  "tokens_saida": 1
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: Quanto é 17 + 25?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "SIMPLES",
+  "latencia_s": 0.8205227497965097,
+  "tokens_entrada": 95,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: O número CAS 1310-73-2 tem dígito verificador correto? Responda sim ou não.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "MEDIA",
+  "latencia_s": 0.7541385837830603,
+  "tokens_entrada": 112,
+  "tokens_saida": 1
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nO número CAS 1310-73-2 tem dígito verificador correto? Responda sim ou não.\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "Sim\n\nCONFIANCA: ALTA",
+  "latencia_s": 0.7051175408996642,
+  "tokens_entrada": 76,
+  "tokens_saida": 9
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: O número CAS 7732-18-4 tem dígito verificador correto? Responda sim ou não.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "MEDIA",
+  "latencia_s": 0.5474247080273926,
+  "tokens_entrada": 112,
+  "tokens_saida": 1
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nO número CAS 7732-18-4 tem dígito verificador correto? Responda sim ou não.\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "Sim\n\nCONFIANCA: ALTA",
+  "latencia_s": 0.7827647081576288,
+  "tokens_entrada": 76,
+  "tokens_saida": 9
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: Uma loja dá 20% de desconto e depois mais 10% sobre o preço já descontado. Um produto de R$ 250 sai por quantos reais?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "MEDIA",
+  "latencia_s": 0.9421413750387728,
+  "tokens_entrada": 122,
+  "tokens_saida": 1
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: Um trem sai às 14:40 e viaja por 3h35. Depois fica parado 50 minutos e viaja mais 1h20. A que horas ele chega? Use o formato HH:MM.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "COMPLEXA",
+  "latencia_s": 0.6058537908829749,
+  "tokens_entrada": 135,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: Quantos dias há de 15 de fevereiro de 2024 até 10 de abril de 2024, sem contar o dia inicial?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "MEDIA",
+  "latencia_s": 0.5916471253149211,
+  "tokens_entrada": 120,
+  "tokens_saida": 1
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: Ana é mais velha que Bia. Bia é mais velha que Caio. Duda é mais nova que Caio. Eva é mais velha que Ana. Quem é a segunda pessoa mais velha?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "COMPLEXA",
+  "latencia_s": 0.6493939161300659,
+  "tokens_entrada": 124,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: Tenho 3 caixas. Cada caixa tem 4 pacotes e cada pacote tem 6 canetas. Dei 15 canetas e perdi um pacote inteiro. Quantas canetas sobraram?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "COMPLEXA",
+  "latencia_s": 0.6347583746537566,
+  "tokens_entrada": 128,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: Um investimento de R$ 1000 rende 10% ao ano com juros compostos. Qual é o valor, em reais e sem centavos, depois de 3 anos?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "COMPLEXA",
+  "latencia_s": 0.6142624174244702,
+  "tokens_entrada": 126,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: Numa sala há 5 pessoas e cada uma aperta a mão de todas as outras uma vez. Depois chegam mais 2 pessoas, que apertam a mão de todos os presentes, inclusive entre si. Quantos apertos de mão houve no total?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "COMPLEXA",
+  "latencia_s": 0.7408166248351336,
+  "tokens_entrada": 137,
+  "tokens_saida": 3
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nNuma sala há 5 pessoas e cada uma aperta a mão de todas as outras uma vez. Depois chegam mais 2 pessoas, que apertam a mão de todos os presentes, inclusive entre si. Quantos apertos de mão houve no total?\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "21\n\nCONFIANCA: ALTA",
+  "latencia_s": 0.9935739999637008,
+  "tokens_entrada": 101,
+  "tokens_saida": 10
+ },
+ "gemma-4-26b-a4b-it\nVocê é um roteador de modelos. Classifique a pergunta em um nível.\nSIMPLES: fato direto, tradução ou classificação de um passo só.\nMEDIA: extração, conta curta ou regra bem definida.\nCOMPLEXA: várias etapas de raciocínio ou cálculo encadeado.\nResponda com uma única palavra: SIMPLES, MEDIA ou COMPLEXA.\n\nPergunta: Se hoje é quarta-feira, que dia da semana será daqui a 100 dias?": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "MEDIA",
+  "latencia_s": 0.5936077497899532,
+  "tokens_entrada": 105,
+  "tokens_saida": 1
+ },
+ "gemma-4-26b-a4b-it\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nSe hoje é quarta-feira, que dia da semana será daqui a 100 dias?\n\nNa última linha escreva CONFIANCA: ALTA se tiver certeza da resposta, ou CONFIANCA: BAIXA se não tiver.": {
+  "modelo": "gemma-4-26b-a4b-it",
+  "texto": "Sexta-feira\n\nCONFIANCA: ALTA",
+  "latencia_s": 0.7479723328724504,
+  "tokens_entrada": 69,
+  "tokens_saida": 13
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nNuma sala há 5 pessoas e cada uma aperta a mão de todas as outras uma vez. Depois chegam mais 2 pessoas, que apertam a mão de todos os presentes, inclusive entre si. Quantos apertos de mão houve no total?": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "21",
+  "latencia_s": 3.88315741578117,
+  "tokens_entrada": 103,
+  "tokens_saida": 225
+ },
+ "gemini-4-hydrogen\nResponda de forma direta, apenas com a resposta final, sem explicação.\n\nSe hoje é quarta-feira, que dia da semana será daqui a 100 dias?": {
+  "modelo": "gemini-4-hydrogen",
+  "texto": "Sexta-feira.",
+  "latencia_s": 10.575398291926831,
+  "tokens_entrada": 72,
+  "tokens_saida": 58
+ }
+}
